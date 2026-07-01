@@ -1,0 +1,89 @@
+{
+  "8_onus": {
+    "graph_rl": {
+      "mean_reward": -21814.59976832118,
+      "std_reward": 170.95079517798686,
+      "mean_latency_ms": 35.16639431540279,
+      "std_latency_ms": 0.194450928192951,
+      "mean_p95_latency_ms": 41.606253009250715,
+      "mean_congestion_rate": 0.82,
+      "mean_energy": 71.08962354312759
+    },
+    "shortest_path": {
+      "mean_reward": -19915.947736169303,
+      "std_reward": 179.52833007425681,
+      "mean_latency_ms": 35.01123791448867,
+      "std_latency_ms": 0.2161436892818072,
+      "mean_p95_latency_ms": 41.53812123777302,
+      "mean_congestion_rate": 0.82,
+      "mean_energy": 40.02013385186619
+    },
+    "greedy_offload": {
+      "mean_reward": -19915.947736169303,
+      "std_reward": 179.52833007425681,
+      "mean_latency_ms": 35.01123791448867,
+      "std_latency_ms": 0.2161436892818072,
+      "mean_p95_latency_ms": 41.53812123777302,
+      "mean_congestion_rate": 0.82,
+      "mean_energy": 40.02013385186619
+    }
+  },
+  "12_onus": {
+    "graph_rl": {
+      "mean_reward": -30034.291812016,
+      "std_reward": 148.40373022530426,
+      "mean_latency_ms": 36.52642472389735,
+      "std_latency_ms": 0.039490086352760384,
+      "mean_p95_latency_ms": 43.30616598797648,
+      "mean_congestion_rate": 0.8250000000000001,
+      "mean_energy": 106.27671288896573
+    },
+    "shortest_path": {
+      "mean_reward": -27206.30403390487,
+      "std_reward": 172.00983793759758,
+      "mean_latency_ms": 36.28073142316098,
+      "std_latency_ms": 0.1661716670840054,
+      "mean_p95_latency_ms": 43.214938994857896,
+      "mean_congestion_rate": 0.8250000000000001,
+      "mean_energy": 60.020128813333685
+    },
+    "greedy_offload": {
+      "mean_reward": -27206.30403390487,
+      "std_reward": 172.00983793759758,
+      "mean_latency_ms": 36.28073142316098,
+      "std_latency_ms": 0.1661716670840054,
+      "mean_p95_latency_ms": 43.214938994857896,
+      "mean_congestion_rate": 0.8250000000000001,
+      "mean_energy": 60.020128813333685
+    }
+  },
+  "16_onus": {
+    "graph_rl": {
+      "mean_reward": -37684.34897284197,
+      "std_reward": 29.315210992335235,
+      "mean_latency_ms": 37.22116862568525,
+      "std_latency_ms": 0.024178894095307275,
+      "mean_p95_latency_ms": 43.877189945916655,
+      "mean_congestion_rate": 0.8450000000000001,
+      "mean_energy": 140.62354817297262
+    },
+    "shortest_path": {
+      "mean_reward": -33985.1030207134,
+      "std_reward": 47.69534359183859,
+      "mean_latency_ms": 36.92344554521472,
+      "std_latency_ms": 0.04937814478845533,
+      "mean_p95_latency_ms": 43.77258140505504,
+      "mean_congestion_rate": 0.8450000000000001,
+      "mean_energy": 80.02012965468008
+    },
+    "greedy_offload": {
+      "mean_reward": -33985.1030207134,
+      "std_reward": 47.69534359183859,
+      "mean_latency_ms": 36.92344554521472,
+      "std_latency_ms": 0.04937814478845533,
+      "mean_p95_latency_ms": 43.77258140505504,
+      "mean_congestion_rate": 0.8450000000000001,
+      "mean_energy": 80.02012965468008
+    }
+  }
+}

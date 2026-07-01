@@ -1,0 +1,32 @@
+{
+  "failure_0%": {
+    "mean_reward": -21814.59976832118,
+    "std_reward": 170.95079517798686,
+    "mean_latency_ms": 35.16639431540279,
+    "std_latency_ms": 0.194450928192951,
+    "mean_p95_latency_ms": 41.606253009250715,
+    "mean_congestion_rate": 0.82,
+    "mean_energy": 71.08962354312759,
+    "degradation_ratio": 1.0
+  },
+  "failure_10%": {
+    "mean_reward": -21886.94293732144,
+    "std_reward": 165.77821137220016,
+    "mean_latency_ms": 35.4199679293174,
+    "std_latency_ms": 0.17738270853788898,
+    "mean_p95_latency_ms": 41.982202604982284,
+    "mean_congestion_rate": 0.82,
+    "mean_energy": 70.94211467918274,
+    "degradation_ratio": 1.0033162730358829
+  },
+  "failure_30%": {
+    "mean_reward": -22232.586774751053,
+    "std_reward": 174.71614402029041,
+    "mean_latency_ms": 36.77683288041832,
+    "std_latency_ms": 0.132296361446728,
+    "mean_p95_latency_ms": 45.097678802737704,
+    "mean_congestion_rate": 0.82,
+    "mean_energy": 71.15300520437096,
+    "degradation_ratio": 1.0191608835765518
+  }
+}

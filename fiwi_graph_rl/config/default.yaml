@@ -1,0 +1,101 @@
+random_seed: 7
+
+env:
+  num_onus: 8
+  num_routers: 4
+  num_mecs: 4
+  devices_per_onu: 20
+  episode_length: 200
+  step_duration_ms: 1.0
+  fiber_capacity_mbps: 1000.0
+  fiber_propagation_ms: 0.1
+  num_spectrum_slices: 4
+  medium_interval: 5
+  slow_interval: 20
+  max_queue: 100.0
+  queue_latency_ms: 0.25
+  mec_service_rate_tasks: 30.0
+  local_service_rate_tasks: 1.0
+  imputation_method: learned
+
+channel:
+  bandwidth_mhz: 40.0
+  snr_min_db: 0.0
+  snr_max_db: 30.0
+  path_loss_exponent: 3.0
+  reference_distance_m: 1.0
+  tx_power_dbm: 23.0
+  noise_floor_dbm: -94.0
+  packet_size_bits: 12000
+  base_delay_ms: 0.2
+
+traffic:
+  poisson_lambda: 1.2
+  burst_probability: 0.05
+  burst_multiplier: 4.0
+  task_size_mbits: 0.256
+
+failure:
+  failure_rate: 0.0
+  min_duration_steps: 5
+  max_duration_steps: 15
+  max_delay_steps: 0
+  stale_threshold_steps: 20
+  imputation_decay: 0.75
+  gradient_noise_std: 0.0
+
+reward:
+  alpha: 1.0
+  beta: 0.5
+  gamma: 0.3
+  congestion_threshold: 0.8
+
+gnn:
+  hidden_dim: 64
+  num_layers: 2
+
+ppo:
+  hidden_dim: 128
+  learning_rate: 0.0003
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_epsilon: 0.2
+  value_coef: 0.5
+  entropy_coef: 0.01
+  max_grad_norm: 0.5
+  update_epochs: 2
+  minibatch_size: 64
+
+federated:
+  staleness_lambda: 0.1
+  sync_frequency_steps: 50
+  stale_skip_threshold_steps: 100
+  share_encoder_only: true
+
+curriculum:
+  stages:
+    - name: no_failures
+      start_episode: 0
+      end_episode: 500
+      failure_rate: 0.0
+      max_delay_steps: 0
+      gradient_noise_std: 0.0
+    - name: moderate_failures
+      start_episode: 500
+      end_episode: 1500
+      failure_rate: 0.1
+      max_delay_steps: 5
+      gradient_noise_std: 0.0
+    - name: severe_failures
+      start_episode: 1500
+      end_episode: 3000
+      failure_rate: 0.3
+      max_delay_steps: 10
+      gradient_noise_std: 0.01
+
+experiments:
+  episodes: 10
+  eval_episodes: 3
+  train_topology_onus: 8
+  generalization_onus: [12, 16]
+  use_wandb: false

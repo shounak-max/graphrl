@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fiwi-graph-rl"
+version = "0.1.0"
+description = "Simulation-first distributed multi-timescale Graph RL for FiWi MEC networks"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.23",
+  "pyyaml>=6.0",
+  "torch>=2.0",
+]
+
+[project.optional-dependencies]
+full = [
+  "gymnasium>=0.29",
+  "torch-geometric>=2.4",
+  "wandb>=0.16",
+]
+dev = [
+  "pytest>=7.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["fiwi_graph_rl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["fiwi_graph_rl/tests"]
+addopts = "-q"

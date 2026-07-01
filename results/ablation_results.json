@@ -1,0 +1,290 @@
+{
+  "full_system": [
+    {
+      "episode": 0,
+      "reward": -21994.45619354236,
+      "mean_latency_ms": 35.29977647385118,
+      "p95_latency_ms": 42.347708708816135,
+      "congestion_penalty": 106.26458718128663,
+      "congestion_rate": 0.815,
+      "energy": 71.80070301072436,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 4
+    },
+    {
+      "episode": 1,
+      "reward": -21587.455222436907,
+      "mean_latency_ms": 34.93009159545959,
+      "p95_latency_ms": 40.831690195286356,
+      "congestion_penalty": 103.2451650799641,
+      "congestion_rate": 0.81,
+      "energy": 71.28200658914305,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 8
+    },
+    {
+      "episode": 2,
+      "reward": -21967.426905506825,
+      "mean_latency_ms": 35.316681069950086,
+      "p95_latency_ms": 41.60529126599659,
+      "congestion_penalty": 105.97078111287865,
+      "congestion_rate": 0.835,
+      "energy": 71.78354300381578,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 12
+    },
+    {
+      "episode": 3,
+      "reward": -22354.403887214285,
+      "mean_latency_ms": 35.80238960695393,
+      "p95_latency_ms": 43.01489727856519,
+      "congestion_penalty": 108.43778265874593,
+      "congestion_rate": 0.81,
+      "energy": 72.50246166581508,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 16
+    },
+    {
+      "episode": 4,
+      "reward": -22077.500430403627,
+      "mean_latency_ms": 35.371970408440355,
+      "p95_latency_ms": 41.48145420994851,
+      "congestion_penalty": 106.64517089758701,
+      "congestion_rate": 0.805,
+      "energy": 72.3098209826143,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 20
+    },
+    {
+      "episode": 5,
+      "reward": -22218.661191556108,
+      "mean_latency_ms": 35.52369728710888,
+      "p95_latency_ms": 41.96804200373126,
+      "congestion_penalty": 107.44705344216132,
+      "congestion_rate": 0.805,
+      "energy": 72.82027316530349,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 24
+    },
+    {
+      "episode": 6,
+      "reward": -22047.686437797613,
+      "mean_latency_ms": 35.408176730445604,
+      "p95_latency_ms": 41.855362473395544,
+      "congestion_penalty": 105.6420450434025,
+      "congestion_rate": 0.835,
+      "energy": 73.36410978947069,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 28
+    },
+    {
+      "episode": 7,
+      "reward": -22089.21616125121,
+      "mean_latency_ms": 35.42080031268929,
+      "p95_latency_ms": 42.62168418321689,
+      "congestion_penalty": 106.84972209497508,
+      "congestion_rate": 0.805,
+      "energy": 72.00139815359732,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 32
+    },
+    {
+      "episode": 8,
+      "reward": -22091.39186699036,
+      "mean_latency_ms": 35.46979803273477,
+      "p95_latency_ms": 42.11057199824907,
+      "congestion_penalty": 107.20688242381188,
+      "congestion_rate": 0.825,
+      "energy": 71.27906696770377,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 36
+    },
+    {
+      "episode": 9,
+      "reward": -21957.97679082094,
+      "mean_latency_ms": 35.490632359219404,
+      "p95_latency_ms": 41.983412798974015,
+      "congestion_penalty": 105.91808810240177,
+      "congestion_rate": 0.85,
+      "energy": 71.13402514561477,
+      "skipped_updates": 0,
+      "curriculum_stage": "no_failures",
+      "fed_aggregations": 40
+    }
+  ],
+  "no_federation": [
+    {
+      "episode": 0,
+      "reward": -21957.000344706834,
+      "mean_latency_ms": 35.32015878266386,
+      "mean_energy": 71.10528353369469
+    },
+    {
+      "episode": 1,
+      "reward": -21579.913242823368,
+      "mean_latency_ms": 34.89586523950211,
+      "mean_energy": 71.27344303757275
+    },
+    {
+      "episode": 2,
+      "reward": -21925.595094904467,
+      "mean_latency_ms": 35.29685155604627,
+      "mean_energy": 71.15564294285619
+    },
+    {
+      "episode": 3,
+      "reward": -22307.167855231186,
+      "mean_latency_ms": 35.900244026572274,
+      "mean_energy": 71.38491267467585
+    },
+    {
+      "episode": 4,
+      "reward": -22059.643754832392,
+      "mean_latency_ms": 35.51799872799109,
+      "mean_energy": 71.51693030258971
+    },
+    {
+      "episode": 5,
+      "reward": -22143.68529214659,
+      "mean_latency_ms": 35.616285480781016,
+      "mean_energy": 71.25624308117105
+    },
+    {
+      "episode": 6,
+      "reward": -21946.212999908374,
+      "mean_latency_ms": 35.469976985538324,
+      "mean_energy": 71.46288894766431
+    },
+    {
+      "episode": 7,
+      "reward": -22050.621573750544,
+      "mean_latency_ms": 35.449223761263426,
+      "mean_energy": 71.26435162991052
+    },
+    {
+      "episode": 8,
+      "reward": -22107.039182084136,
+      "mean_latency_ms": 35.51935688433814,
+      "mean_energy": 71.37458079130965
+    },
+    {
+      "episode": 9,
+      "reward": -21932.071127356558,
+      "mean_latency_ms": 35.317074920044185,
+      "mean_energy": 71.27879187136678
+    }
+  ],
+  "no_gnn": [
+    {
+      "episode": 0,
+      "reward": -21961.33449610586,
+      "mean_latency_ms": 35.22579434518214
+    },
+    {
+      "episode": 1,
+      "reward": -21606.34091535043,
+      "mean_latency_ms": 35.041970321374755
+    },
+    {
+      "episode": 2,
+      "reward": -21945.112072362313,
+      "mean_latency_ms": 35.284475603307015
+    },
+    {
+      "episode": 3,
+      "reward": -22332.584323963765,
+      "mean_latency_ms": 35.88626339303357
+    },
+    {
+      "episode": 4,
+      "reward": -22002.5753087174,
+      "mean_latency_ms": 35.41239551680903
+    },
+    {
+      "episode": 5,
+      "reward": -22084.278275120836,
+      "mean_latency_ms": 35.5673141222389
+    },
+    {
+      "episode": 6,
+      "reward": -21933.15981180721,
+      "mean_latency_ms": 35.327764826819276
+    },
+    {
+      "episode": 7,
+      "reward": -22057.37613027512,
+      "mean_latency_ms": 35.47844456521805
+    },
+    {
+      "episode": 8,
+      "reward": -22129.44522765818,
+      "mean_latency_ms": 35.60238525905589
+    },
+    {
+      "episode": 9,
+      "reward": -21992.761805142156,
+      "mean_latency_ms": 35.461013915889666
+    }
+  ],
+  "no_curriculum": [
+    {
+      "episode": 0,
+      "reward": -22053.989270845083,
+      "mean_latency_ms": 35.659991070288704
+    },
+    {
+      "episode": 1,
+      "reward": -21674.113681731495,
+      "mean_latency_ms": 35.23917174657763
+    },
+    {
+      "episode": 2,
+      "reward": -22013.01860816672,
+      "mean_latency_ms": 35.635952603246125
+    },
+    {
+      "episode": 3,
+      "reward": -22417.267141724842,
+      "mean_latency_ms": 36.279126049200876
+    },
+    {
+      "episode": 4,
+      "reward": -22146.738650484913,
+      "mean_latency_ms": 35.8855104979479
+    },
+    {
+      "episode": 5,
+      "reward": -22236.524765162547,
+      "mean_latency_ms": 35.97354671576896
+    },
+    {
+      "episode": 6,
+      "reward": -22068.917847838107,
+      "mean_latency_ms": 35.85642383343422
+    },
+    {
+      "episode": 7,
+      "reward": -22150.572490265367,
+      "mean_latency_ms": 35.90566396805777
+    },
+    {
+      "episode": 8,
+      "reward": -22195.915234714226,
+      "mean_latency_ms": 35.863558172191645
+    },
+    {
+      "episode": 9,
+      "reward": -22055.123588681636,
+      "mean_latency_ms": 35.74347088928633
+    }
+  ]
+}
